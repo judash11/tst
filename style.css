@@ -1,0 +1,84 @@
+#Form{
+    width: 300px;
+    height: 500px;
+    margin-left: 40%;
+    background-color: rgb(255, 255, 255);
+    margin-top: 10%;
+    position: fixed;
+    border-width: 10px;
+    border-radius: 12px;
+}
+footer{
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    bottom: 0;
+}
+#DivFooter{
+    width: 100%;
+    height: 100px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+body{
+  background-image: url('snowy-mountain-landscape-vector-art-n7goupuu0xauoh9v.jpg');  
+}
+#Form h1{
+    margin-left: 25px;
+}
+#log{
+    color: rgb(78, 78, 78);
+    margin-left: 23%;
+    margin-top: 20%;
+    height: 25px;
+    width: 50%;
+    border-width: 5px;
+    border-radius: 3px;
+}
+#log:active{
+   color: #000; 
+   margin-left: 23%;
+   margin-top: 20%;
+   height: 25px;
+   width: 50%;
+   border-width: 5px;
+    border-radius: 3px;
+}
+#pass{
+    color: rgb(78, 78, 78);
+    margin-left: 23%;
+    margin-top: 20%;
+    height: 25px;
+    width: 50%;
+    border-width: 5px;
+    border-radius: 3px;
+}
+#pass:active{
+    color: #000;
+    margin-left: 23%;
+    margin-top: 20%;
+    height: 25px;
+    width: 50%;
+    border-width: 5px;
+    border-radius: 3px;
+}
+#DivBut{
+    height: 30px;
+    width: 33%;
+    margin-left: 35%;
+    margin-top: 50px;
+}
+#DivBut button{
+    height: 30px;
+    width: 100%;
+    color: #000;
+    border-width: 2px;
+    border-radius: 4px;
+}
+#DivBut button:active{
+    height: 30px;
+    width: 100%;
+    color: #000000;
+    border-width: 2px;
+    border-radius: 4px;
+    background-color: #b4b4b4;
+}
